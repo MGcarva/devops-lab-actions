@@ -1,0 +1,8 @@
+name: Hola DevOps
+on: [push]
+jobs:
+  saludo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Saludar
+        run: echo "Este pipeline se ejecutó automáticamente al hacer push"
